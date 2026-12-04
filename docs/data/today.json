@@ -1,28 +1,21 @@
 {
-  "generated_at": "2026-12-03T06:19:46.109367+05:30",
-  "weekday": "Thursday",
-  "story_count": 9,
+  "generated_at": "2026-12-04T08:56:08.477203+05:30",
+  "weekday": "Friday",
+  "story_count": 6,
   "stories": {
     "gu": {
-      "headline": "1. ગૂગલે રીઅલ-ટાઇમ ઓડિયો મોડેલ્સ Gemini 4 Live અને Live Translate લોન્ચ કર્યા",
-      "what_happened": "ગૂગલે તેના નવા રીઅલ-ટાઇમ ઓડિયો મોડેલ્સ 'Gemini 4 Live' અને 'Gemini 4 Live Translate' રજૂ કર્યા છે, જે અદ્યતન ઓડિયો અને ભાષાંતર ક્ષમતાઓ પૂરી પાડે છે.",
-      "why_it_matters": "આ મોડેલ્સ વૉઇસ આધારિત એપ્લિકેશન્સ અને ગ્લોબલ કમ્યુનિકેશન માટે નવા એન્ટરપ્રાઇઝ સોલ્યુશન્સ વિકસાવવાના દરવાજા ખોલે છે.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
-    },
-    "hi": {
-      "headline": "1. गूगल ने रियल-टाइम ऑडियो मॉडल Gemini 4 Live और Live Translate लॉन्च किए",
-      "what_happened": "गूगल ने अपने नए रियल-टाइम ऑडियो मॉडल 'Gemini 4 Live' और 'Gemini 4 Live Translate' पेश किए हैं, जो उन्नत ऑडियो और अनुवाद क्षमताएं प्रदान करते हैं।",
-      "why_it_matters": "ये मॉडल वॉयस आधारित एप्लिकेशन और वैश्विक संचार के लिए नए एंटरप्राइज समाधान विकसित करने के द्वार खोलते हैं।",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      "headline": "1. ઇન્ટ્યુટ અને ઓપનએઆઈ દ્વારા 'નાઈટફાલ્કન' સિક્યોરિટી ટૂલ લોન્ચ",
+      "what_happened": "ઇન્ટ્યુટ અને ઓપનએઆઈએ સાથે મળીને 'નાઈટફાલ્કન' નામનું સિસ્ટમ વિકસાવ્યું છે, જે બિઝનેસ ડેટા અને ઓપનએઆઈની સાયબર ક્ષમતાઓનો ઉપયોગ કરીને જટિલ વર્કફ્લો અને સિક્યોરિટી ઇન્વેસ્ટિગેશનને ઓટોમેટ કરે છે.",
+      "why_it_matters": "આ ટૂલ એન્ટરપ્રાઇઝ સ્તરે ઓટોમેશન અને સાયબર સિક્યોરિટી ક્ષેત્રે AI ના વ્યવહારિક ઉપયોગનું ઉત્તમ ઉદાહરણ પૂરું પાડે છે.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/intuit"
     },
     "en": {
-      "headline": "1. Google Launches Real-Time Audio Models Gemini 4 Live and Live Translate",
-      "what_happened": "Google has introduced its new real-time audio models 'Gemini 4 Live' and 'Gemini 4 Live Translate', which provide advanced audio and translation capabilities.",
-      "why_it_matters": "These models open the door to developing new enterprise solutions for voice-based applications and global communication.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+      "headline": "1. Intuit and OpenAI Launch 'Nightfalcon' Security Tool",
+      "what_happened": "Intuit and OpenAI have jointly developed a system named 'Nightfalcon', which uses business data and OpenAI's cyber capabilities to automate complex workflows and security investigations.",
+      "why_it_matters": "This tool provides an excellent example of the practical use of AI in automation and cybersecurity at the enterprise level.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/intuit"
     }
   }
 }
