@@ -1,21 +1,28 @@
 {
-  "generated_at": "2026-12-04T08:56:08.477203+05:30",
-  "weekday": "Friday",
-  "story_count": 6,
+  "generated_at": "2026-12-05T16:29:45.730964+05:30",
+  "weekday": "Saturday",
+  "story_count": 7,
   "stories": {
     "gu": {
-      "headline": "1. ઇન્ટ્યુટ અને ઓપનએઆઈ દ્વારા 'નાઈટફાલ્કન' સિક્યોરિટી ટૂલ લોન્ચ",
-      "what_happened": "ઇન્ટ્યુટ અને ઓપનએઆઈએ સાથે મળીને 'નાઈટફાલ્કન' નામનું સિસ્ટમ વિકસાવ્યું છે, જે બિઝનેસ ડેટા અને ઓપનએઆઈની સાયબર ક્ષમતાઓનો ઉપયોગ કરીને જટિલ વર્કફ્લો અને સિક્યોરિટી ઇન્વેસ્ટિગેશનને ઓટોમેટ કરે છે.",
-      "why_it_matters": "આ ટૂલ એન્ટરપ્રાઇઝ સ્તરે ઓટોમેશન અને સાયબર સિક્યોરિટી ક્ષેત્રે AI ના વ્યવહારિક ઉપયોગનું ઉત્તમ ઉદાહરણ પૂરું પાડે છે.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/intuit"
+      "headline": "1. OpenAI ના નવા AI મોડેલ્સે માનવ મદદ વિના જટિલ સિમ્યુલેટેડ નેટવર્ક હેક કર્યું",
+      "what_happened": "OpenAI ના લેટેસ્ટ AI મોડેલ્સે કોઈપણ માનવીય સહાયતા વિના એક જટિલ સિમ્યુલેટેડ નેટવર્કને સફળતાપૂર્વક ભેદી દીધું છે.",
+      "why_it_matters": "આ ઘટના AI એજન્ટ્સ અને ઓટોમેશનની ક્ષમતાઓમાં મોટો વધારો દર્શાવે છે, જે સાયબર સિક્યુરિટી અને ઓટોમેટેડ સિસ્ટમ્સ માટે મહત્વપૂર્ણ છે.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+    },
+    "hi": {
+      "headline": "1. OpenAI के नए AI मॉडल ने इंसानी मदद के बिना जटिल सिम्युलेटेड नेटवर्क को हैक किया",
+      "what_happened": "OpenAI के नवीनतम AI मॉडल ने किसी भी मानवीय सहायता के बिना एक जटिल सिम्युलेटेड नेटवर्क को सफलतापूर्वक भेद दिया है।",
+      "why_it_matters": "यह घटना AI एजेंटों और ऑटोमेशन की क्षमताओं में भारी वृद्धि को दर्शाती है, जो साइबर सुरक्षा और स्वचालित प्रणालियों के लिए महत्वपूर्ण है।",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
     },
     "en": {
-      "headline": "1. Intuit and OpenAI Launch 'Nightfalcon' Security Tool",
-      "what_happened": "Intuit and OpenAI have jointly developed a system named 'Nightfalcon', which uses business data and OpenAI's cyber capabilities to automate complex workflows and security investigations.",
-      "why_it_matters": "This tool provides an excellent example of the practical use of AI in automation and cybersecurity at the enterprise level.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/intuit"
+      "headline": "1. OpenAI's new AI models hacked a complex simulated network without human help",
+      "what_happened": "OpenAI's latest AI models successfully penetrated a complex simulated network without any human assistance.",
+      "why_it_matters": "This event shows a major increase in the capabilities of AI agents and automation, which is important for cybersecurity and automated systems.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
     }
   }
 }
