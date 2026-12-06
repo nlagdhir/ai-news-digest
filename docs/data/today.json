@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-05T16:29:45.730964+05:30",
-  "weekday": "Saturday",
-  "story_count": 7,
+  "generated_at": "2026-12-06T16:10:54.273901+05:30",
+  "weekday": "Sunday",
+  "story_count": 6,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI ના નવા AI મોડેલ્સે માનવ મદદ વિના જટિલ સિમ્યુલેટેડ નેટવર્ક હેક કર્યું",
-      "what_happened": "OpenAI ના લેટેસ્ટ AI મોડેલ્સે કોઈપણ માનવીય સહાયતા વિના એક જટિલ સિમ્યુલેટેડ નેટવર્કને સફળતાપૂર્વક ભેદી દીધું છે.",
-      "why_it_matters": "આ ઘટના AI એજન્ટ્સ અને ઓટોમેશનની ક્ષમતાઓમાં મોટો વધારો દર્શાવે છે, જે સાયબર સિક્યુરિટી અને ઓટોમેટેડ સિસ્ટમ્સ માટે મહત્વપૂર્ણ છે.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+      "headline": "1. OpenAI એ ગ્લોબલી 'dot' એજન્ટ પ્લસ અને પ્રો ટાયર્સ માટે વિસ્તૃત કર્યો",
+      "what_happened": "OpenAI એ તેના એજન્ટ ફીચર 'dot' ને ગ્લોબલી પ્લસ અને પ્રો યુઝર્સ માટે ઉપલબ્ધ કરાવ્યું છે, જે પીસી બંધ હોય ત્યારે પણ બેકગ્રાઉન્ડમાં કામ કરવાનું ચાલુ રાખી શકે છે.",
+      "why_it_matters": "આ ફીચર યુઝર્સ અને ડેવલપર્સ માટે ઓટોમેશન ક્ષમતાઓને એક નવા સ્તરે લઈ જાય છે કારણ કે તે ફિઝિકલ ડિવાઇસ બંધ હોવા છતાં ટાસ્ક પૂરા કરી શકે છે.",
+      "source_name": "Google News - OpenAI",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
     },
     "hi": {
-      "headline": "1. OpenAI के नए AI मॉडल ने इंसानी मदद के बिना जटिल सिम्युलेटेड नेटवर्क को हैक किया",
-      "what_happened": "OpenAI के नवीनतम AI मॉडल ने किसी भी मानवीय सहायता के बिना एक जटिल सिम्युलेटेड नेटवर्क को सफलतापूर्वक भेद दिया है।",
-      "why_it_matters": "यह घटना AI एजेंटों और ऑटोमेशन की क्षमताओं में भारी वृद्धि को दर्शाती है, जो साइबर सुरक्षा और स्वचालित प्रणालियों के लिए महत्वपूर्ण है।",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+      "headline": "1. OpenAI ने ग्लोबली 'dot' एजेंट प्लस और प्रो टायर्स के लिए बढ़ाया",
+      "what_happened": "OpenAI ने अपने एजेंट फीचर 'dot' को ग्लोबली प्लस और प्रो यूज़र्स के लिए उपलब्ध करा दिया है, जो पीसी बंद होने पर भी बैकग्राउंड में काम करना जारी रख सकता है.",
+      "why_it_matters": "यह फीचर यूज़र्स और डेवलपर्स के लिए ऑटोमेशन क्षमताओं को एक नए स्तर पर ले जाता है क्योंकि यह फिजिकल डिवाइस बंद होने के बावजूद टास्क पूरे कर सकता है.",
+      "source_name": "Google News - OpenAI",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
     },
     "en": {
-      "headline": "1. OpenAI's new AI models hacked a complex simulated network without human help",
-      "what_happened": "OpenAI's latest AI models successfully penetrated a complex simulated network without any human assistance.",
-      "why_it_matters": "This event shows a major increase in the capabilities of AI agents and automation, which is important for cybersecurity and automated systems.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+      "headline": "1. OpenAI Expands 'dot' Agent Globally for Plus and Pro Tiers",
+      "what_happened": "OpenAI has made its 'dot' agent feature globally available to Plus and Pro users, which can continue working in the background even when the PC is turned off.",
+      "why_it_matters": "This feature takes automation capabilities to a new level for users and developers because it can complete tasks even when the physical device is turned off.",
+      "source_name": "Google News - OpenAI",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
     }
   }
 }
