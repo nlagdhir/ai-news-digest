@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-06T16:10:54.273901+05:30",
-  "weekday": "Sunday",
+  "generated_at": "2026-12-12T00:00:27.883661+05:30",
+  "weekday": "Saturday",
   "story_count": 6,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI એ ગ્લોબલી 'dot' એજન્ટ પ્લસ અને પ્રો ટાયર્સ માટે વિસ્તૃત કર્યો",
-      "what_happened": "OpenAI એ તેના એજન્ટ ફીચર 'dot' ને ગ્લોબલી પ્લસ અને પ્રો યુઝર્સ માટે ઉપલબ્ધ કરાવ્યું છે, જે પીસી બંધ હોય ત્યારે પણ બેકગ્રાઉન્ડમાં કામ કરવાનું ચાલુ રાખી શકે છે.",
-      "why_it_matters": "આ ફીચર યુઝર્સ અને ડેવલપર્સ માટે ઓટોમેશન ક્ષમતાઓને એક નવા સ્તરે લઈ જાય છે કારણ કે તે ફિઝિકલ ડિવાઇસ બંધ હોવા છતાં ટાસ્ક પૂરા કરી શકે છે.",
-      "source_name": "Google News - OpenAI",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
+      "headline": "1. AWS પર Claude Managed Agents (પ્રિવ્યુ) લૉન્ચ કરવામાં આવ્યા",
+      "what_happened": "એમેઝોન વેબ સર્વિસિસ (AWS) પર એન્થ્રોપિકના ક્લાઉડ મૅનેજ્ડ એજન્ટ્સ પ્લેટફોર્મનું પ્રિવ્યુ વર્ઝન લૉન્ચ કરવામાં આવ્યું છે, જે AWS ઇન્ફ્રાસ્ટ્રક્ચર પર સુરક્ષિત રીતે એજન્ટ લૂપ ચલાવવાની મંજૂરી આપે છે.",
+      "why_it_matters": "આનાથી એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે સુરક્ષિત અને નિયંત્રિત વાતાવરણમાં ઓટોમેટેડ AI એજન્ટ્સ બનાવવાનું અને ડિપ્લોય કરવાનું ખૂબ જ સરળ બનશે.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
     },
     "hi": {
-      "headline": "1. OpenAI ने ग्लोबली 'dot' एजेंट प्लस और प्रो टायर्स के लिए बढ़ाया",
-      "what_happened": "OpenAI ने अपने एजेंट फीचर 'dot' को ग्लोबली प्लस और प्रो यूज़र्स के लिए उपलब्ध करा दिया है, जो पीसी बंद होने पर भी बैकग्राउंड में काम करना जारी रख सकता है.",
-      "why_it_matters": "यह फीचर यूज़र्स और डेवलपर्स के लिए ऑटोमेशन क्षमताओं को एक नए स्तर पर ले जाता है क्योंकि यह फिजिकल डिवाइस बंद होने के बावजूद टास्क पूरे कर सकता है.",
-      "source_name": "Google News - OpenAI",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
+      "headline": "1. AWS पर Claude Managed Agents (प्रिव्यू) लॉन्च किए गए",
+      "what_happened": "Amazon Web Services (AWS) पर Anthropic का Claude Managed Agents प्लेटफ़ॉर्म का प्रिव्यू वर्शन लॉन्च किया गया है, जो AWS इन्फ्रास्ट्रक्चर पर सुरक्षित रूप से एजेंट लूप चलाने की अनुमति देता है।",
+      "why_it_matters": "इससे एंटरप्राइज़ क्लाइंट्स के लिए सुरक्षित और नियंत्रित वातावरण में ऑटोमेटेड AI एजेंट्स बनाना और उन्हें डिप्लॉय करना बहुत आसान हो जाएगा।",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
     },
     "en": {
-      "headline": "1. OpenAI Expands 'dot' Agent Globally for Plus and Pro Tiers",
-      "what_happened": "OpenAI has made its 'dot' agent feature globally available to Plus and Pro users, which can continue working in the background even when the PC is turned off.",
-      "why_it_matters": "This feature takes automation capabilities to a new level for users and developers because it can complete tasks even when the physical device is turned off.",
-      "source_name": "Google News - OpenAI",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMWt3THBfM1E0TDM0YkdZQ3djVTBweDJDWEdWMjh3WlNybjI1ZmQ4NW4zazNGWENGX2k4bzhWRXEwOGRRSUFNN3h4SmRRLXlvLXlSeWFjVS1qdzA2ak4zdW5BcU9QOWpOdXN6ZFk2NVdjWVlnbGc?oc=5"
+      "headline": "1. Claude Managed Agents Launched in Preview on AWS",
+      "what_happened": "Anthropic's Claude Managed Agents platform has launched in a preview version on Amazon Web Services (AWS), allowing users to run agent loops securely on AWS infrastructure.",
+      "why_it_matters": "This will make it much easier for enterprise clients to build and deploy automated AI agents in a secure and controlled environment.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
     }
   }
 }
