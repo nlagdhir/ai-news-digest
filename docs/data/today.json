@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-12T00:00:27.883661+05:30",
+  "generated_at": "2026-12-12T22:38:27.888648+05:30",
   "weekday": "Saturday",
-  "story_count": 6,
+  "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. AWS પર Claude Managed Agents (પ્રિવ્યુ) લૉન્ચ કરવામાં આવ્યા",
-      "what_happened": "એમેઝોન વેબ સર્વિસિસ (AWS) પર એન્થ્રોપિકના ક્લાઉડ મૅનેજ્ડ એજન્ટ્સ પ્લેટફોર્મનું પ્રિવ્યુ વર્ઝન લૉન્ચ કરવામાં આવ્યું છે, જે AWS ઇન્ફ્રાસ્ટ્રક્ચર પર સુરક્ષિત રીતે એજન્ટ લૂપ ચલાવવાની મંજૂરી આપે છે.",
-      "why_it_matters": "આનાથી એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે સુરક્ષિત અને નિયંત્રિત વાતાવરણમાં ઓટોમેટેડ AI એજન્ટ્સ બનાવવાનું અને ડિપ્લોય કરવાનું ખૂબ જ સરળ બનશે.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+      "headline": "1. OpenAI એ GPT-6.3 Astra મોડેल લોન્ચ કર્યું: ડાયરેક્ટ ઓડિયો-વિડિયો પ્રોસેસિંગની સુવિધા",
+      "what_happened": "OpenAI એ તેનું નવું ફ્લેગશિપ મોડેલ GPT-6.3 Astra રજૂ કર્યું છે, જે ડાયરેક્ટ ઓડિયો-વિડિયો પ્રોસેસિંગ અને આખો દિવસ ચાલુ રહે તેવા પર્સિસ્ટન્ટ મોડ સાથે આવે છે.",
+      "why_it_matters": "આ મોડેલ અત્યંત અટપટા કાર્યો અને રિયલ-ટાઇમ મલ્ટિમીડિયા પ્રોસેસિંગ માટે ક્ષમતાઓમાં મોટો વધારો કરે છે, જેનાથી AI નો ઉપયોગ વધુ વ્યાપક બનશે.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     "hi": {
-      "headline": "1. AWS पर Claude Managed Agents (प्रिव्यू) लॉन्च किए गए",
-      "what_happened": "Amazon Web Services (AWS) पर Anthropic का Claude Managed Agents प्लेटफ़ॉर्म का प्रिव्यू वर्शन लॉन्च किया गया है, जो AWS इन्फ्रास्ट्रक्चर पर सुरक्षित रूप से एजेंट लूप चलाने की अनुमति देता है।",
-      "why_it_matters": "इससे एंटरप्राइज़ क्लाइंट्स के लिए सुरक्षित और नियंत्रित वातावरण में ऑटोमेटेड AI एजेंट्स बनाना और उन्हें डिप्लॉय करना बहुत आसान हो जाएगा।",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+      "headline": "1. OpenAI ने GPT-6.3 Astra मॉडल लॉन्च किया: डायरेक्ट ऑडियो-वीडियो प्रोसेसिंग की सुविधा",
+      "what_happened": "OpenAI ने अपना नया फ्लैगशिप मॉडल GPT-6.3 Astra पेश किया है, जो डायरेक्ट ऑडियो-वीडियो प्रोसेसिंग और पूरे दिन चलने वाले पर्जिस्टेंट मोड के साथ आता है।",
+      "why_it_matters": "यह मॉडल बेहद जटिल कार्यों और रीयल-टाइम मल्टीमीडिया प्रोसेसिंग की क्षमताओं में बड़ा इजाफा करता है, जिससे AI का उपयोग और अधिक व्यापक हो जाएगा।",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     "en": {
-      "headline": "1. Claude Managed Agents Launched in Preview on AWS",
-      "what_happened": "Anthropic's Claude Managed Agents platform has launched in a preview version on Amazon Web Services (AWS), allowing users to run agent loops securely on AWS infrastructure.",
-      "why_it_matters": "This will make it much easier for enterprise clients to build and deploy automated AI agents in a secure and controlled environment.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+      "headline": "1. OpenAI Launches GPT-6.3 Astra Model with Direct Audio-Video Processing",
+      "what_happened": "OpenAI has introduced its new flagship model, GPT-6.3 Astra, which features direct audio-video processing and an all-day persistent mode.",
+      "why_it_matters": "This model significantly boosts capabilities for highly complex tasks and real-time multimedia processing, making AI usage much more widespread.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
     }
   }
 }
