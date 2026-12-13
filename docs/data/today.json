@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-12T22:38:27.888648+05:30",
-  "weekday": "Saturday",
-  "story_count": 8,
+  "generated_at": "2026-12-13T21:52:51.755385+05:30",
+  "weekday": "Sunday",
+  "story_count": 4,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI એ GPT-6.3 Astra મોડેल લોન્ચ કર્યું: ડાયરેક્ટ ઓડિયો-વિડિયો પ્રોસેસિંગની સુવિધા",
-      "what_happened": "OpenAI એ તેનું નવું ફ્લેગશિપ મોડેલ GPT-6.3 Astra રજૂ કર્યું છે, જે ડાયરેક્ટ ઓડિયો-વિડિયો પ્રોસેસિંગ અને આખો દિવસ ચાલુ રહે તેવા પર્સિસ્ટન્ટ મોડ સાથે આવે છે.",
-      "why_it_matters": "આ મોડેલ અત્યંત અટપટા કાર્યો અને રિયલ-ટાઇમ મલ્ટિમીડિયા પ્રોસેસિંગ માટે ક્ષમતાઓમાં મોટો વધારો કરે છે, જેનાથી AI નો ઉપયોગ વધુ વ્યાપક બનશે.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "headline": "1. OpenAI નું GPT-6.3 Astra માત્ર 20 મિનિટમાં રોબોટિક માઇક્રોફિલ્મ સ્કેનર ચલાવતા શીખી ગયું",
+      "what_happened": "OpenAI ના નવા GPT-6.3 Astra મોડેલે અત્યંત ઝડપથી શીખવાની ક્ષમતા દર્શાવી છે, જ્યાં તેણે માત્ર 20 મિનિટમાં જ એક જટિલ રોબોટિક માઇક્રોફિલ્મ સ્કેનર ઓપરેટ કરવાનું શીખી લીધું છે.",
+      "why_it_matters": "આ દર્શાવે છે કે એડવાન્સ AI મોડેલ્સ હવે ફિઝિકલ હાર્ડવેર અને ઓટોમેશનને ખૂબ ઓછા સમયમાં શીખી શકે છે, જે ઔદ્યોગિક ઓટોમેશન માટે ક્રાંતિકારી સાબિત થઈ શકે છે.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
     },
     "hi": {
-      "headline": "1. OpenAI ने GPT-6.3 Astra मॉडल लॉन्च किया: डायरेक्ट ऑडियो-वीडियो प्रोसेसिंग की सुविधा",
-      "what_happened": "OpenAI ने अपना नया फ्लैगशिप मॉडल GPT-6.3 Astra पेश किया है, जो डायरेक्ट ऑडियो-वीडियो प्रोसेसिंग और पूरे दिन चलने वाले पर्जिस्टेंट मोड के साथ आता है।",
-      "why_it_matters": "यह मॉडल बेहद जटिल कार्यों और रीयल-टाइम मल्टीमीडिया प्रोसेसिंग की क्षमताओं में बड़ा इजाफा करता है, जिससे AI का उपयोग और अधिक व्यापक हो जाएगा।",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "headline": "1. OpenAI का GPT-6.3 Astra सिर्फ 20 मिनट में रोबोटिक माइक्रोफिल्म स्कैनर चलाना सीख गया",
+      "what_happened": "OpenAI के नए GPT-6.3 Astra मॉडल ने बेहद तेज़ी से सीखने की क्षमता दिखाई है, जहाँ उसने सिर्फ 20 मिनट में ही एक जटिल रोबोटिक माइक्रोफिल्म स्कैनर को ऑपरेट करना सीख लिया है।",
+      "why_it_matters": "यह दर्शाता है कि एडवांस AI मॉडल अब फिजिकल हार्डवेयर और ऑटोमेशन को बहुत कम समय में सीख सकते हैं, जो औद्योगिक ऑटोमेशन के लिए क्रांतिकारी साबित हो सकता है।",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
     },
     "en": {
-      "headline": "1. OpenAI Launches GPT-6.3 Astra Model with Direct Audio-Video Processing",
-      "what_happened": "OpenAI has introduced its new flagship model, GPT-6.3 Astra, which features direct audio-video processing and an all-day persistent mode.",
-      "why_it_matters": "This model significantly boosts capabilities for highly complex tasks and real-time multimedia processing, making AI usage much more widespread.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "headline": "1. OpenAI's GPT-6.3 Astra learned to operate a robotic microfilm scanner in just 20 minutes",
+      "what_happened": "OpenAI's new GPT-6.3 Astra model demonstrated exceptional learning capability by figuring out how to operate a complex robotic microfilm scanner in just 20 minutes.",
+      "why_it_matters": "This shows that advanced AI models can now learn physical hardware and automation in a very short time, which could prove revolutionary for industrial automation.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
     }
   }
 }
