@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-13T21:52:51.755385+05:30",
-  "weekday": "Sunday",
-  "story_count": 4,
+  "generated_at": "2026-12-14T23:19:21.570296+05:30",
+  "weekday": "Monday",
+  "story_count": 5,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI નું GPT-6.3 Astra માત્ર 20 મિનિટમાં રોબોટિક માઇક્રોફિલ્મ સ્કેનર ચલાવતા શીખી ગયું",
-      "what_happened": "OpenAI ના નવા GPT-6.3 Astra મોડેલે અત્યંત ઝડપથી શીખવાની ક્ષમતા દર્શાવી છે, જ્યાં તેણે માત્ર 20 મિનિટમાં જ એક જટિલ રોબોટિક માઇક્રોફિલ્મ સ્કેનર ઓપરેટ કરવાનું શીખી લીધું છે.",
-      "why_it_matters": "આ દર્શાવે છે કે એડવાન્સ AI મોડેલ્સ હવે ફિઝિકલ હાર્ડવેર અને ઓટોમેશનને ખૂબ ઓછા સમયમાં શીખી શકે છે, જે ઔદ્યોગિક ઓટોમેશન માટે ક્રાંતિકારી સાબિત થઈ શકે છે.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+      "headline": "1. ગૂગલે નવું જેમિની એજન્ટ લોન્ચ કર્યું જે શોપિંગ અને બિઝનેસ કોલ્સ હેન્ડલ કરી શકે છે",
+      "what_happened": "ગૂગલે તેનું નવું જેમિની એજન્ટ યુ.એસ., કેનેડા, ઓસ્ટ્રેલિયા અને દક્ષિણ કોરિયામાં યુઝર્સ માટે ઉપલબ્ધ કરાવ્યું છે, જે શોપિંગ કરવા, સાઇન ઇન કરવા અને બિઝનેસને કોલ કરવાની ક્ષમતા ધરાવે છે.",
+      "why_it_matters": "આ એજન્ટ યુઝર્સના રોજિંદા કાર્યો જાતે જ પૂર્ણ કરવા માટે સક્ષમ છે, જે ઓટોમેશન અને એડવાન્સ્ડ AI ક્ષમતાઓની નવી દિશા સૂચવે છે.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     },
     "hi": {
-      "headline": "1. OpenAI का GPT-6.3 Astra सिर्फ 20 मिनट में रोबोटिक माइक्रोफिल्म स्कैनर चलाना सीख गया",
-      "what_happened": "OpenAI के नए GPT-6.3 Astra मॉडल ने बेहद तेज़ी से सीखने की क्षमता दिखाई है, जहाँ उसने सिर्फ 20 मिनट में ही एक जटिल रोबोटिक माइक्रोफिल्म स्कैनर को ऑपरेट करना सीख लिया है।",
-      "why_it_matters": "यह दर्शाता है कि एडवांस AI मॉडल अब फिजिकल हार्डवेयर और ऑटोमेशन को बहुत कम समय में सीख सकते हैं, जो औद्योगिक ऑटोमेशन के लिए क्रांतिकारी साबित हो सकता है।",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+      "headline": "1. गूगल ने नया जेमिनी एजेंट लॉन्च किया जो शॉपिंग और बिजनेस कॉल संभाल सकता है",
+      "what_happened": "गूगल ने यू.एस., कनाडा, ऑस्ट्रेलिया और दक्षिण कोरिया में यूजर्स के लिए अपना नया जेमिनी एजेंट उपलब्ध करा दिया है, जिसमें शॉपिंग करने, साइन इन करने और बिजनेस को कॉल करने की क्षमता है।",
+      "why_it_matters": "यह एजेंट यूजर्स के रोजमर्रा के कामों को खुद ही पूरा करने में सक्षम है, जो ऑटोमेशन और एडवांस्ड AI क्षमताओं की एक नई दिशा दिखाता है।",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     },
     "en": {
-      "headline": "1. OpenAI's GPT-6.3 Astra learned to operate a robotic microfilm scanner in just 20 minutes",
-      "what_happened": "OpenAI's new GPT-6.3 Astra model demonstrated exceptional learning capability by figuring out how to operate a complex robotic microfilm scanner in just 20 minutes.",
-      "why_it_matters": "This shows that advanced AI models can now learn physical hardware and automation in a very short time, which could prove revolutionary for industrial automation.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+      "headline": "1. Google Launches New Gemini Agent That Can Handle Shopping and Business Calls",
+      "what_happened": "Google has made its new Gemini agent available to users in the U.S., Canada, Australia, and South Korea, with the ability to shop, sign in, and make business calls.",
+      "why_it_matters": "This agent is capable of completing users' everyday tasks on its own, pointing to a new direction in automation and advanced AI capabilities.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
     }
   }
 }
