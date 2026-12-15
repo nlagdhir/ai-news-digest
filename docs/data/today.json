@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-14T23:19:21.570296+05:30",
-  "weekday": "Monday",
-  "story_count": 5,
+  "generated_at": "2026-12-16T03:28:08.580899+05:30",
+  "weekday": "Wednesday",
+  "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. ગૂગલે નવું જેમિની એજન્ટ લોન્ચ કર્યું જે શોપિંગ અને બિઝનેસ કોલ્સ હેન્ડલ કરી શકે છે",
-      "what_happened": "ગૂગલે તેનું નવું જેમિની એજન્ટ યુ.એસ., કેનેડા, ઓસ્ટ્રેલિયા અને દક્ષિણ કોરિયામાં યુઝર્સ માટે ઉપલબ્ધ કરાવ્યું છે, જે શોપિંગ કરવા, સાઇન ઇન કરવા અને બિઝનેસને કોલ કરવાની ક્ષમતા ધરાવે છે.",
-      "why_it_matters": "આ એજન્ટ યુઝર્સના રોજિંદા કાર્યો જાતે જ પૂર્ણ કરવા માટે સક્ષમ છે, જે ઓટોમેશન અને એડવાન્સ્ડ AI ક્ષમતાઓની નવી દિશા સૂચવે છે.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      "headline": "1. Meesho એ કોડ રિવ્યૂ માટે ઓપનએઆઈના Codex SDK નો ઉપયોગ શરૂ કર્યો",
+      "what_happened": "મીશુ (Meesho) કંપનીએ GPT-6.1 Sol અને Codex SDK ની મદદથી એક એવી ઓટોમેટેડ કોડ રિવ્યૂ સિસ્ટમ બનાવી છે જે લો-રિસ્ક પુલ રિક્વેસ્ટ્સને જાતે જ ક્લિયર કરી નાખે છે અને સંભવિત બગ્સ શોધી કાઢે છે.",
+      "why_it_matters": "ડેવલપમેન્ટ ટીમ્સનું રૂટિન કામ ઓટોમેટ કરવા અને એન્ટરપ્રાઇઝ પ્રોડક્ટિવિટી વધારવા માટે આ એક ઉત્તમ ઉદાહરણ છે.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     "hi": {
-      "headline": "1. गूगल ने नया जेमिनी एजेंट लॉन्च किया जो शॉपिंग और बिजनेस कॉल संभाल सकता है",
-      "what_happened": "गूगल ने यू.एस., कनाडा, ऑस्ट्रेलिया और दक्षिण कोरिया में यूजर्स के लिए अपना नया जेमिनी एजेंट उपलब्ध करा दिया है, जिसमें शॉपिंग करने, साइन इन करने और बिजनेस को कॉल करने की क्षमता है।",
-      "why_it_matters": "यह एजेंट यूजर्स के रोजमर्रा के कामों को खुद ही पूरा करने में सक्षम है, जो ऑटोमेशन और एडवांस्ड AI क्षमताओं की एक नई दिशा दिखाता है।",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      "headline": "1. मीशू ने कोड रिव्यू के लिए ओपनएआई के कोडेक्स एसडीके का उपयोग शुरू किया",
+      "what_happened": "मीशू कंपनी ने जीपीटी-6.1 सॉल और कोडेक्स एसडीके की मदद से एक ऐसी ऑटोमेटेड कोड रिव्यू सिस्टम बनाई है जो कम जोखिम वाली पुल रिक्वेस्ट्स को खुद ही क्लियर कर देती है और संभावित बग्स ढूंढ निकालती है।",
+      "why_it_matters": "डेवलपमेंट टीमों के रूटीन काम को ऑटोमेट करने और एंटरप्राइज प्रोडक्टिविटी बढ़ाने के लिए यह एक बेहतरीन उदाहरण है।",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     },
     "en": {
-      "headline": "1. Google Launches New Gemini Agent That Can Handle Shopping and Business Calls",
-      "what_happened": "Google has made its new Gemini agent available to users in the U.S., Canada, Australia, and South Korea, with the ability to shop, sign in, and make business calls.",
-      "why_it_matters": "This agent is capable of completing users' everyday tasks on its own, pointing to a new direction in automation and advanced AI capabilities.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      "headline": "1. Meesho starts using OpenAI's Codex SDK for code reviews",
+      "what_happened": "Meesho has built an automated code review system using GPT-6.1 Sol and the Codex SDK that automatically clears low-risk pull requests and detects potential bugs.",
+      "why_it_matters": "This is a great example of automating routine tasks for development teams and increasing enterprise productivity.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
     }
   }
 }
