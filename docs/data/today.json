@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-16T03:28:08.580899+05:30",
+  "generated_at": "2026-12-16T19:09:23.762292+05:30",
   "weekday": "Wednesday",
   "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. Meesho એ કોડ રિવ્યૂ માટે ઓપનએઆઈના Codex SDK નો ઉપયોગ શરૂ કર્યો",
-      "what_happened": "મીશુ (Meesho) કંપનીએ GPT-6.1 Sol અને Codex SDK ની મદદથી એક એવી ઓટોમેટેડ કોડ રિવ્યૂ સિસ્ટમ બનાવી છે જે લો-રિસ્ક પુલ રિક્વેસ્ટ્સને જાતે જ ક્લિયર કરી નાખે છે અને સંભવિત બગ્સ શોધી કાઢે છે.",
-      "why_it_matters": "ડેવલપમેન્ટ ટીમ્સનું રૂટિન કામ ઓટોમેટ કરવા અને એન્ટરપ્રાઇઝ પ્રોડક્ટિવિટી વધારવા માટે આ એક ઉત્તમ ઉદાહરણ છે.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      "headline": "1. Amazon Bedrock AgentCore સાથે મલ્ટી-એજન્ટ વર્કફ્લો બનાવવાની નવી રીત રજૂ થઈ",
+      "what_happened": "AWS એ Amazon Bedrock AgentCore નો ઉપયોગ કરીને હ્યુમન-ઇન-ધ-લૂપ મલ્ટી-એજન્ટ વર્કફ્લો બનાવવાની નવી પદ્ધતિ અને આર્કિટેક્ચર રજૂ કર્યું છે.",
+      "why_it_matters": "આનાથી એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે સુરક્ષિત અને ઓટોમેટેડ બિઝનેસ પ્રોસેસ મેનેજમેન્ટ એપ્લિકેશન્સ બનાવવાનું ઘણું સરળ બને છે.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
     },
     "hi": {
-      "headline": "1. मीशू ने कोड रिव्यू के लिए ओपनएआई के कोडेक्स एसडीके का उपयोग शुरू किया",
-      "what_happened": "मीशू कंपनी ने जीपीटी-6.1 सॉल और कोडेक्स एसडीके की मदद से एक ऐसी ऑटोमेटेड कोड रिव्यू सिस्टम बनाई है जो कम जोखिम वाली पुल रिक्वेस्ट्स को खुद ही क्लियर कर देती है और संभावित बग्स ढूंढ निकालती है।",
-      "why_it_matters": "डेवलपमेंट टीमों के रूटीन काम को ऑटोमेट करने और एंटरप्राइज प्रोडक्टिविटी बढ़ाने के लिए यह एक बेहतरीन उदाहरण है।",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      "headline": "1. अमेज़ॅन ने Bedrock AgentCore के साथ मल्टी-एजेंट वर्कफ़्लो बनाने का नया तरीका पेश किया",
+      "what_happened": "AWS ने Amazon Bedrock AgentCore का उपयोग करके ह्यूमन-इन-द-लूप मल्टी-एजेंट वर्कफ़्लो बनाने की एक नई पद्धति और आर्किटेक्चर पेश किया है।",
+      "why_it_matters": "इससे एंटरप्राइज़ क्लाइंट्स के लिए सुरक्षित और स्वचालित बिजनेस प्रोसेस मैनेजमेंट एप्लीकेशन बनाना बहुत आसान हो जाता है।",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
     },
     "en": {
-      "headline": "1. Meesho starts using OpenAI's Codex SDK for code reviews",
-      "what_happened": "Meesho has built an automated code review system using GPT-6.1 Sol and the Codex SDK that automatically clears low-risk pull requests and detects potential bugs.",
-      "why_it_matters": "This is a great example of automating routine tasks for development teams and increasing enterprise productivity.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+      "headline": "1. Amazon Introduces New Way to Build Multi-Agent Workflows with Bedrock AgentCore",
+      "what_happened": "AWS has introduced a new method and architecture for building human-in-the-loop multi-agent workflows using Amazon Bedrock AgentCore.",
+      "why_it_matters": "This makes it much easier for enterprise clients to build secure and automated business process management applications.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
     }
   }
 }
