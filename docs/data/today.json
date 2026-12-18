@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-16T19:09:23.762292+05:30",
-  "weekday": "Wednesday",
+  "generated_at": "2026-12-18T14:06:28.920034+05:30",
+  "weekday": "Friday",
   "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. Amazon Bedrock AgentCore સાથે મલ્ટી-એજન્ટ વર્કફ્લો બનાવવાની નવી રીત રજૂ થઈ",
-      "what_happened": "AWS એ Amazon Bedrock AgentCore નો ઉપયોગ કરીને હ્યુમન-ઇન-ધ-લૂપ મલ્ટી-એજન્ટ વર્કફ્લો બનાવવાની નવી પદ્ધતિ અને આર્કિટેક્ચર રજૂ કર્યું છે.",
-      "why_it_matters": "આનાથી એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે સુરક્ષિત અને ઓટોમેટેડ બિઝનેસ પ્રોસેસ મેનેજમેન્ટ એપ્લિકેશન્સ બનાવવાનું ઘણું સરળ બને છે.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+      "headline": "1. Lovable હવે નેટિવ iOS અને Android એપ્સ માટે વાઇબ-કોડિંગ સપોર્ટ આપે છે",
+      "what_happened": "AI એપ બિલ્ડર પ્લેટફોર્મ Lovable હવે વેબ એપ્સ ઉપરાંત યૂઝર્સને એપલ અને ગૂગલના એપ સ્ટોર માટે નેટિવ મોબાઇલ એપ્સ બનાવવામાં, ટેસ્ટ કરવામાં અને સબમિટ કરવામાં મદદ કરી રહ્યું છે.",
+      "why_it_matters": "આ ફીચર નો-કોડ અને AI-આધારિત એપ ડેવલપમેન્ટને વધુ વેગ આપશે, જેનાથી ક્લાયન્ટ્સ માટે મોબાઇલ એપ્સ ઝડપથી બનાવી શકાશે.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     "hi": {
-      "headline": "1. अमेज़ॅन ने Bedrock AgentCore के साथ मल्टी-एजेंट वर्कफ़्लो बनाने का नया तरीका पेश किया",
-      "what_happened": "AWS ने Amazon Bedrock AgentCore का उपयोग करके ह्यूमन-इन-द-लूप मल्टी-एजेंट वर्कफ़्लो बनाने की एक नई पद्धति और आर्किटेक्चर पेश किया है।",
-      "why_it_matters": "इससे एंटरप्राइज़ क्लाइंट्स के लिए सुरक्षित और स्वचालित बिजनेस प्रोसेस मैनेजमेंट एप्लीकेशन बनाना बहुत आसान हो जाता है।",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+      "headline": "1. Lovable अब नेटिव iOS और Android ऐप्स के लिए वाइब-कोडिंग सपोर्ट देता है",
+      "what_happened": "AI ऐप बिल्डर प्लेटफॉर्म Lovable अब वेब ऐप्स के अलावा यूज़र्स को एप्पल और गूगल के ऐप स्टोर के लिए नेटिव मोबाइल ऐप्स बनाने, टेस्ट करने और सबमिट करने में मदद कर रहा है।",
+      "why_it_matters": "यह फीचर नो-कोड और AI-आधारित ऐप डेवलपमेंट को और अधिक गति देगा, जिससे क्लाइंट्स के लिए मोबाइल ऐप्स तेजी से बनाई जा सकेंगी।",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     "en": {
-      "headline": "1. Amazon Introduces New Way to Build Multi-Agent Workflows with Bedrock AgentCore",
-      "what_happened": "AWS has introduced a new method and architecture for building human-in-the-loop multi-agent workflows using Amazon Bedrock AgentCore.",
-      "why_it_matters": "This makes it much easier for enterprise clients to build secure and automated business process management applications.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/"
+      "headline": "1. Lovable Now Offers Vibe-Coding Support for Native iOS and Android Apps",
+      "what_happened": "AI app builder platform Lovable is now helping users build, test, and submit native mobile apps for Apple and Google app stores, in addition to web apps.",
+      "why_it_matters": "This feature will further accelerate no-code and AI-driven app development, making it possible to build mobile apps for clients much faster.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     }
   }
 }
