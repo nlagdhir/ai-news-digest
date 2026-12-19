@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-18T14:06:28.920034+05:30",
-  "weekday": "Friday",
-  "story_count": 8,
+  "generated_at": "2026-12-19T13:47:30.157796+05:30",
+  "weekday": "Saturday",
+  "story_count": 7,
   "stories": {
     "gu": {
-      "headline": "1. Lovable હવે નેટિવ iOS અને Android એપ્સ માટે વાઇબ-કોડિંગ સપોર્ટ આપે છે",
-      "what_happened": "AI એપ બિલ્ડર પ્લેટફોર્મ Lovable હવે વેબ એપ્સ ઉપરાંત યૂઝર્સને એપલ અને ગૂગલના એપ સ્ટોર માટે નેટિવ મોબાઇલ એપ્સ બનાવવામાં, ટેસ્ટ કરવામાં અને સબમિટ કરવામાં મદદ કરી રહ્યું છે.",
-      "why_it_matters": "આ ફીચર નો-કોડ અને AI-આધારિત એપ ડેવલપમેન્ટને વધુ વેગ આપશે, જેનાથી ક્લાયન્ટ્સ માટે મોબાઇલ એપ્સ ઝડપથી બનાવી શકાશે.",
+      "headline": "1. OpenAI એ ChatGPT માં લાઈવ વિડિયો ચેટ ફીચર ઉમેર્યું",
+      "what_happened": "OpenAI એ ChatGPT માં લાઈવ વિડિયો ચેટની શરૂઆત કરી છે, જેના દ્વારા યૂઝર્સ ફોન કેમેરાની મદદથી આસપાસની વસ્તુઓ દેખાડીને લાઈવ સવાલો પૂછી શકે છે.",
+      "why_it_matters": "આ મલ્ટીમોડલ ક્ષમતા યૂઝર ઇન્ટરેક્શનને વધુ સહજ અને વાસ્તવિક સમય આધારિત બનાવે છે, જે મોબાઇલ એપ ડેવલપમેન્ટ ક્ષેત્ર માટે નવી તકો ખોલે છે.",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     },
     "hi": {
-      "headline": "1. Lovable अब नेटिव iOS और Android ऐप्स के लिए वाइब-कोडिंग सपोर्ट देता है",
-      "what_happened": "AI ऐप बिल्डर प्लेटफॉर्म Lovable अब वेब ऐप्स के अलावा यूज़र्स को एप्पल और गूगल के ऐप स्टोर के लिए नेटिव मोबाइल ऐप्स बनाने, टेस्ट करने और सबमिट करने में मदद कर रहा है।",
-      "why_it_matters": "यह फीचर नो-कोड और AI-आधारित ऐप डेवलपमेंट को और अधिक गति देगा, जिससे क्लाइंट्स के लिए मोबाइल ऐप्स तेजी से बनाई जा सकेंगी।",
+      "headline": "1. OpenAI ने ChatGPT में लाइव वीडियो चैट फीचर जोड़ा",
+      "what_happened": "OpenAI ने ChatGPT में लाइव वीडियो चैट की शुरुआत की है, जिसके जरिए यूजर्स फोन कैमरे की मदद से आसपास की चीजें दिखाकर लाइव सवाल पूछ सकते हैं।",
+      "why_it_matters": "यह मल्टीमॉडल क्षमता यूजर इंटरेक्शन को अधिक सहज और वास्तविक समय आधारित बनाती है, जो मोबाइल ऐप डेवलपमेंट क्षेत्र के लिए नए अवसर खोलती है।",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     },
     "en": {
-      "headline": "1. Lovable Now Offers Vibe-Coding Support for Native iOS and Android Apps",
-      "what_happened": "AI app builder platform Lovable is now helping users build, test, and submit native mobile apps for Apple and Google app stores, in addition to web apps.",
-      "why_it_matters": "This feature will further accelerate no-code and AI-driven app development, making it possible to build mobile apps for clients much faster.",
+      "headline": "1. OpenAI adds live video chat feature to ChatGPT",
+      "what_happened": "OpenAI has launched a live video chat feature in ChatGPT, allowing users to show their surroundings using a phone camera and ask live questions.",
+      "why_it_matters": "This multimodal capability makes user interaction more natural and real-time, opening up new opportunities for mobile app development.",
       "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     }
   }
 }
