@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-19T13:47:30.157796+05:30",
-  "weekday": "Saturday",
-  "story_count": 7,
+  "generated_at": "2026-12-20T14:03:02.854286+05:30",
+  "weekday": "Sunday",
+  "story_count": 5,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI એ ChatGPT માં લાઈવ વિડિયો ચેટ ફીચર ઉમેર્યું",
-      "what_happened": "OpenAI એ ChatGPT માં લાઈવ વિડિયો ચેટની શરૂઆત કરી છે, જેના દ્વારા યૂઝર્સ ફોન કેમેરાની મદદથી આસપાસની વસ્તુઓ દેખાડીને લાઈવ સવાલો પૂછી શકે છે.",
-      "why_it_matters": "આ મલ્ટીમોડલ ક્ષમતા યૂઝર ઇન્ટરેક્શનને વધુ સહજ અને વાસ્તવિક સમય આધારિત બનાવે છે, જે મોબાઇલ એપ ડેવલપમેન્ટ ક્ષેત્ર માટે નવી તકો ખોલે છે.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "headline": "1. OpenAI એ સ્કાયડાઇવ લોન્ચ કર્યું જે ChatGPT ને લાઇવ વિડિયો દ્વારા કમ્પ્યુટર કંટ્રોલ કરવા દે છે",
+      "what_happened": "OpenAI એ 'Skydive' નામનું નવું ફીચર લોન્ચ કર્યું છે, જે ChatGPT ને લાઇવ વિડિયો ફીડ દ્વારા કમ્પ્યુટર સ્ક્રીન જોઈને સીધા જ કમ્પ્યુટર ઓપરેટ કરવાની ક્ષમતા આપે છે.",
+      "why_it_matters": "આ ટેક્નોલોજી એઆઈ એજન્ટ્સ અને યુઝર ઇન્ટરનેશનલ કંટ્રોલમાં એક મોટું ક્રાંતિકારી પગલું છે, જે ઓટોમેશન અને ડેસ્કટોપ ટાસ્ક હેન્ડલિંગને તદ્દન સરળ બનાવી શકે છે.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
     },
     "hi": {
-      "headline": "1. OpenAI ने ChatGPT में लाइव वीडियो चैट फीचर जोड़ा",
-      "what_happened": "OpenAI ने ChatGPT में लाइव वीडियो चैट की शुरुआत की है, जिसके जरिए यूजर्स फोन कैमरे की मदद से आसपास की चीजें दिखाकर लाइव सवाल पूछ सकते हैं।",
-      "why_it_matters": "यह मल्टीमॉडल क्षमता यूजर इंटरेक्शन को अधिक सहज और वास्तविक समय आधारित बनाती है, जो मोबाइल ऐप डेवलपमेंट क्षेत्र के लिए नए अवसर खोलती है।",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "headline": "1. OpenAI ने 'Skydive' लॉन्च किया, जिससे ChatGPT लाइव वीडियो के जरिए कंप्यूटर को नियंत्रित कर सकता है",
+      "what_happened": "OpenAI ने 'Skydive' नाम का एक नया फीचर लॉन्च किया है, जो ChatGPT को लाइव वीडियो फीड के जरिए कंप्यूटर स्क्रीन देखकर सीधे कंप्यूटर संचालित करने की क्षमता देता है।",
+      "why_it_matters": "यह तकनीक AI एजेंटों और यूजर इंटरैक्शन कंट्रोल में एक बड़ा क्रांतिकारी कदम है, जो ऑटोमेशन और डेस्कटॉप टास्क हैंडलिंग को बेहद आसान बना सकती है।",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
     },
     "en": {
-      "headline": "1. OpenAI adds live video chat feature to ChatGPT",
-      "what_happened": "OpenAI has launched a live video chat feature in ChatGPT, allowing users to show their surroundings using a phone camera and ask live questions.",
-      "why_it_matters": "This multimodal capability makes user interaction more natural and real-time, opening up new opportunities for mobile app development.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "headline": "1. OpenAI Launches Skydive to Let ChatGPT Control Computers via Live Video",
+      "what_happened": "OpenAI has launched a new feature called Skydive, which gives ChatGPT the ability to operate computers directly by watching the computer screen through a live video feed.",
+      "why_it_matters": "This technology is a major revolutionary step in AI agents and user interface control, which can completely simplify automation and desktop task handling.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
     }
   }
 }
