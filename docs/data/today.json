@@ -1,28 +1,21 @@
 {
-  "generated_at": "2026-12-20T14:03:02.854286+05:30",
-  "weekday": "Sunday",
-  "story_count": 5,
+  "generated_at": "2026-12-22T14:50:11.354206+05:30",
+  "weekday": "Tuesday",
+  "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. OpenAI એ સ્કાયડાઇવ લોન્ચ કર્યું જે ChatGPT ને લાઇવ વિડિયો દ્વારા કમ્પ્યુટર કંટ્રોલ કરવા દે છે",
-      "what_happened": "OpenAI એ 'Skydive' નામનું નવું ફીચર લોન્ચ કર્યું છે, જે ChatGPT ને લાઇવ વિડિયો ફીડ દ્વારા કમ્પ્યુટર સ્ક્રીન જોઈને સીધા જ કમ્પ્યુટર ઓપરેટ કરવાની ક્ષમતા આપે છે.",
-      "why_it_matters": "આ ટેક્નોલોજી એઆઈ એજન્ટ્સ અને યુઝર ઇન્ટરનેશનલ કંટ્રોલમાં એક મોટું ક્રાંતિકારી પગલું છે, જે ઓટોમેશન અને ડેસ્કટોપ ટાસ્ક હેન્ડલિંગને તદ્દન સરળ બનાવી શકે છે.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
-    },
-    "hi": {
-      "headline": "1. OpenAI ने 'Skydive' लॉन्च किया, जिससे ChatGPT लाइव वीडियो के जरिए कंप्यूटर को नियंत्रित कर सकता है",
-      "what_happened": "OpenAI ने 'Skydive' नाम का एक नया फीचर लॉन्च किया है, जो ChatGPT को लाइव वीडियो फीड के जरिए कंप्यूटर स्क्रीन देखकर सीधे कंप्यूटर संचालित करने की क्षमता देता है।",
-      "why_it_matters": "यह तकनीक AI एजेंटों और यूजर इंटरैक्शन कंट्रोल में एक बड़ा क्रांतिकारी कदम है, जो ऑटोमेशन और डेस्कटॉप टास्क हैंडलिंग को बेहद आसान बना सकती है।",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+      "headline": "1. AWS પર Claude Opus 5.6 અને Claude Sonnet 5.6 મોડલ્સ લોન્ચ",
+      "what_happened": "Amazon Bedrock અને AWS પ્લેટફોર્મ પર Claude Opus 5.6 અને Claude Sonnet 5.6 મોડલ્સ ઉપલબ્ધ કરાવવામાં આવ્યા છે.",
+      "why_it_matters": "ડેવલપર્સ અને એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે ક્લાઉડ પર અત્યાધુનિક AI મોડલ્સનો ઉપયોગ કરવાનું વધુ સરળ બને છે.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
     },
     "en": {
-      "headline": "1. OpenAI Launches Skydive to Let ChatGPT Control Computers via Live Video",
-      "what_happened": "OpenAI has launched a new feature called Skydive, which gives ChatGPT the ability to operate computers directly by watching the computer screen through a live video feed.",
-      "why_it_matters": "This technology is a major revolutionary step in AI agents and user interface control, which can completely simplify automation and desktop task handling.",
-      "source_name": "The Decoder",
-      "source_url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/"
+      "headline": "1. Claude Opus 5.6 and Claude Sonnet 5.6 Models Launched on AWS",
+      "what_happened": "Claude Opus 5.6 and Claude Sonnet 5.6 models have been made available on the Amazon Bedrock and AWS platforms.",
+      "why_it_matters": "It makes it much easier for developers and enterprise clients to use advanced AI models on the cloud.",
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
     }
   }
 }
