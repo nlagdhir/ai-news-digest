@@ -1,21 +1,28 @@
 {
-  "generated_at": "2026-12-22T14:50:11.354206+05:30",
-  "weekday": "Tuesday",
+  "generated_at": "2026-12-23T14:28:24.221896+05:30",
+  "weekday": "Wednesday",
   "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. AWS પર Claude Opus 5.6 અને Claude Sonnet 5.6 મોડલ્સ લોન્ચ",
-      "what_happened": "Amazon Bedrock અને AWS પ્લેટફોર્મ પર Claude Opus 5.6 અને Claude Sonnet 5.6 મોડલ્સ ઉપલબ્ધ કરાવવામાં આવ્યા છે.",
-      "why_it_matters": "ડેવલપર્સ અને એન્ટરપ્રાઇઝ ક્લાયન્ટ્સ માટે ક્લાઉડ પર અત્યાધુનિક AI મોડલ્સનો ઉપયોગ કરવાનું વધુ સરળ બને છે.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+      "headline": "1. OpenAI એ ફાઇનાન્શિયલ સર્વિસીઝ માટે GPT-6.3 Astra સાથે નવું ChatGPT લૉન્ચ કર્યું",
+      "what_happened": "ઓપનએઆઈએ ફાઇનાન્શિયલ સેક્ટર માટે ખાસ GPT-6.3 Astra મોડેલ પર આધારિત નવું ChatGPT રજૂ કર્યું છે, જેમાં મજબૂત ફાઇનાન્શિયલ રીઝનિંગ, સર્ચ ટૂલ્સ અને કંપની સ્ક્રિનિંગ સુવિધાઓ સામેલ છે.",
+      "why_it_matters": "આ અપડેટ ફાઇનાન્શિયલ ક્ષેત્રની કંપનીઓને વધુ સચોટ ડેટા અને એનાલિસિસ આપવા માટે એડવાન્સ્ડ AI ક્ષમતાઓ પ્રદાન કરે છે.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    "hi": {
+      "headline": "1. OpenAI ने वित्तीय सेवाओं के लिए GPT-6.3 Astra के साथ नया ChatGPT लॉन्च किया",
+      "what_happened": "OpenAI ने वित्तीय क्षेत्र के लिए विशेष रूप से GPT-6.3 Astra मॉडल पर आधारित नया ChatGPT पेश किया है, जिसमें मजबूत वित्तीय तर्क, सर्च टूल और कंपनी स्क्रीनिंग सुविधाएं शामिल हैं।",
+      "why_it_matters": "यह अपडेट वित्तीय क्षेत्र की कंपनियों को अधिक सटीक डेटा और विश्लेषण देने के लिए उन्नत AI क्षमताएं प्रदान करता है।",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     "en": {
-      "headline": "1. Claude Opus 5.6 and Claude Sonnet 5.6 Models Launched on AWS",
-      "what_happened": "Claude Opus 5.6 and Claude Sonnet 5.6 models have been made available on the Amazon Bedrock and AWS platforms.",
-      "why_it_matters": "It makes it much easier for developers and enterprise clients to use advanced AI models on the cloud.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/"
+      "headline": "1. OpenAI Launches New ChatGPT with GPT-6.3 Astra for Financial Services",
+      "what_happened": "OpenAI has introduced a new ChatGPT specifically for the financial sector, powered by the GPT-6.3 Astra model, which includes strong financial reasoning, search tools, and company screening features.",
+      "why_it_matters": "This update provides advanced AI capabilities to financial companies, offering them more accurate data and analysis.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   }
 }
