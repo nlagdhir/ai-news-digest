@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-24T14:36:51.844209+05:30",
-  "weekday": "Thursday",
-  "story_count": 5,
+  "generated_at": "2026-12-25T14:48:46.477571+05:30",
+  "weekday": "Friday",
+  "story_count": 8,
   "stories": {
     "gu": {
-      "headline": "1. Amazon Bedrock AgentCore માં થર્ડ-પાર્ટી ગાર્ડરેલ્સ માટે સપોર્ટ ઉમેરાયો",
-      "what_happened": "AWS એ જાહેરાત કરી છે કે Amazon Bedrock AgentCore હવે થર્ડ-પાર્ટી ગાર્ડરેલ્સને સપોર્ટ કરે છે, જેનાથી ડેવલપર્સ એજન્ટ પ્રોમ્પ્ટ્સ અને મોડેલ રિસ્પોન્સ પર સુરક્ષા તપાસ લાગુ કરી શકે છે.",
-      "why_it_matters": "આ ફીચર એન્ટરપ્રાઈઝ ગ્રાહકો માટે સુરક્ષા અને કોમ્પ્લાયન્સ વધારવા માટે અત્યંત મહત્વપૂર્ણ છે.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+      "headline": "1. લોકપ્રિય ટૂ-ડૂ એપ 'થિંગ્સ' હવે ChatGPT અને Claude સાથે ઇન્ટિગ્રેટ થઈ",
+      "what_happened": "લોકપ્રિય ટાસ્ક મેનેજમેન્ટ એપ 'Things' માં હવે ChatGPT અને Claude નું સપોર્ટ ઉમેરવામાં આવ્યું છે, જેથી યુઝર્સ એઆઈ આસિસ્ટન્ટ્સ દ્વારા જ ટાસ્ક બનાવી અને મેનેજ કરી શકે.",
+      "why_it_matters": "આ અપડેટ યુઝર્સને તેમની પ્રોડક્ટિવિટી એપ્સ અને એઆઈ મોડેલ્સ વચ્ચે સીધો સેતુ પૂરો પાડે છે, જે રૂટિન કામકાજને સરળ બનાવે છે.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     "hi": {
-      "headline": "1. Amazon Bedrock AgentCore में थर्ड-पार्टी गार्डरेल्स के लिए सपोर्ट जोड़ा गया",
-      "what_happened": "AWS ने घोषणा की है कि Amazon Bedrock AgentCore अब थर्ड-पार्टी गार्डरेल्स को सपोर्ट करता है, जिससे डेवलपर्स एजेंट प्रॉम्प्ट्स और मॉडल रिस्पॉन्स पर सुरक्षा जांच लागू कर सकते हैं।",
-      "why_it_matters": "यह फ़ीचर एंटरप्राइज ग्राहकों के लिए सुरक्षा और अनुपालन (कंप्लायंस) बढ़ाने के लिए बेहद महत्वपूर्ण है।",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+      "headline": "1. लोकप्रिय टू-डू ऐप 'थिंग्स' अब ChatGPT और Claude के साथ इंटीग्रेट हुई",
+      "what_happened": "लोकप्रिय टास्क मैनेजमेंट ऐप 'Things' में अब ChatGPT और Claude का सपोर्ट जोड़ा गया है, जिससे यूजर्स एआई असिस्टेंट्स के जरिए ही टास्क बना और मैनेज कर सकें।",
+      "why_it_matters": "यह अपडेट यूजर्स को उनकी प्रोडक्टिविटी ऐप्स और एआई मॉडल्स के बीच सीधा सेतु प्रदान करता है, जो रूटीन कामकाज को आसान बनाता है।",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     "en": {
-      "headline": "1. Amazon Bedrock AgentCore Adds Support for Third-Party Guardrails",
-      "what_happened": "AWS has announced that Amazon Bedrock AgentCore now supports third-party guardrails, allowing developers to apply safety checks on agent prompts and model responses.",
-      "why_it_matters": "This feature is extremely important for enterprise customers to enhance security and compliance.",
-      "source_name": "AWS Machine Learning Blog",
-      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+      "headline": "1. Popular to-do app 'Things' now integrates with ChatGPT and Claude",
+      "what_happened": "Popular task management app 'Things' has added support for ChatGPT and Claude, allowing users to create and manage tasks directly through AI assistants.",
+      "why_it_matters": "This update provides users with a direct bridge between their productivity apps and AI models, making routine work simpler.",
+      "source_name": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     }
   }
 }
