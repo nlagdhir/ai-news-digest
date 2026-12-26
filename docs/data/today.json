@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-25T14:48:46.477571+05:30",
-  "weekday": "Friday",
-  "story_count": 8,
+  "generated_at": "2026-12-26T14:23:27.842721+05:30",
+  "weekday": "Saturday",
+  "story_count": 7,
   "stories": {
     "gu": {
-      "headline": "1. લોકપ્રિય ટૂ-ડૂ એપ 'થિંગ્સ' હવે ChatGPT અને Claude સાથે ઇન્ટિગ્રેટ થઈ",
-      "what_happened": "લોકપ્રિય ટાસ્ક મેનેજમેન્ટ એપ 'Things' માં હવે ChatGPT અને Claude નું સપોર્ટ ઉમેરવામાં આવ્યું છે, જેથી યુઝર્સ એઆઈ આસિસ્ટન્ટ્સ દ્વારા જ ટાસ્ક બનાવી અને મેનેજ કરી શકે.",
-      "why_it_matters": "આ અપડેટ યુઝર્સને તેમની પ્રોડક્ટિવિટી એપ્સ અને એઆઈ મોડેલ્સ વચ્ચે સીધો સેતુ પૂરો પાડે છે, જે રૂટિન કામકાજને સરળ બનાવે છે.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "headline": "1. Nvidia એ open-source 'nano-code2video' એજન્ટ રજૂ કર્યો, જે કોડને 3D સીન્સમાં ફેરવે છે",
+      "what_happened": "Nvidia દ્વારા એક નવો open-source nano-code2video એજન્ટ લોન્ચ કરવામાં આવ્યો છે, જે પ્રોગ્રામિંગ કોડને સીધા જ એડિટ કરી શકાય તેવા 3D વિઝ્યુઅલ સીન્સમાં રૂપાંતરિત કરવાની ક્ષમતા ધરાવે છે.",
+      "why_it_matters": "આ ટેક્નોલોજી ડેવલપર્સ અને ડિઝાઇનર્સ માટે 3D કન્ટેન્ટ બનાવવાની પ્રક્રિયાને અત્યંત ઝડપી અને સરળ બનાવે છે, જે AI એજન્ટ્સની ક્ષમતાઓમાં નવો ઉમેરો કરે છે.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
     },
     "hi": {
-      "headline": "1. लोकप्रिय टू-डू ऐप 'थिंग्स' अब ChatGPT और Claude के साथ इंटीग्रेट हुई",
-      "what_happened": "लोकप्रिय टास्क मैनेजमेंट ऐप 'Things' में अब ChatGPT और Claude का सपोर्ट जोड़ा गया है, जिससे यूजर्स एआई असिस्टेंट्स के जरिए ही टास्क बना और मैनेज कर सकें।",
-      "why_it_matters": "यह अपडेट यूजर्स को उनकी प्रोडक्टिविटी ऐप्स और एआई मॉडल्स के बीच सीधा सेतु प्रदान करता है, जो रूटीन कामकाज को आसान बनाता है।",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "headline": "1. Nvidia ने open-source 'nano-code2video' एजेंट पेश किया, जो कोड को 3D दृश्यों में बदलता है",
+      "what_happened": "Nvidia द्वारा एक नया open-source nano-code2video एजेंट लॉन्च किया गया है, जो प्रोग्रामिंग कोड को सीधे एडिट किए जाने योग्य 3D विजुअल दृश्यों में बदलने की क्षमता रखता है।",
+      "why_it_matters": "यह तकनीक डेवलपर्स और डिजाइनर्स के लिए 3D कंटेंट बनाने की प्रक्रिया को बेहद तेज और आसान बनाती है, जो AI एजेंटों की क्षमताओं में एक नया विस्तार करती है।",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
     },
     "en": {
-      "headline": "1. Popular to-do app 'Things' now integrates with ChatGPT and Claude",
-      "what_happened": "Popular task management app 'Things' has added support for ChatGPT and Claude, allowing users to create and manage tasks directly through AI assistants.",
-      "why_it_matters": "This update provides users with a direct bridge between their productivity apps and AI models, making routine work simpler.",
-      "source_name": "TechCrunch AI",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "headline": "1. Nvidia Introduces Open-Source 'nano-code2video' Agent That Turns Code into 3D Scenes",
+      "what_happened": "Nvidia has launched a new open-source nano-code2video agent that has the ability to convert programming code directly into editable 3D visual scenes.",
+      "why_it_matters": "This technology makes the process of creating 3D content extremely fast and easy for developers and designers, adding a new capability to AI agents.",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
     }
   }
 }
